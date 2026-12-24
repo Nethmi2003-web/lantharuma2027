@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 260">
+  <defs>
+    <radialGradient id="lg" cx="0.5" cy="0.4" r="0.65">
+      <stop offset="0" stop-color="#F5E3B8"/>
+      <stop offset="0.55" stop-color="#E9B96A"/>
+      <stop offset="1" stop-color="#8a5f2a"/>
+    </radialGradient>
+    <linearGradient id="lgCap" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8a5f2a"/>
+      <stop offset="1" stop-color="#5a3d1c"/>
+    </linearGradient>
+    <radialGradient id="lgGlow" cx="0.5" cy="0.45" r="0.55">
+      <stop offset="0" stop-color="#E9B96A" stop-opacity="0.8"/>
+      <stop offset="1" stop-color="#E9B96A" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="200" height="260" fill="#171320"/>
+  <ellipse cx="100" cy="140" rx="80" ry="100" fill="url(#lgGlow)"/>
+  <line x1="100" y1="0" x2="100" y2="40" stroke="#8a5f2a" stroke-width="3"/>
+  <rect x="82" y="36" width="36" height="14" rx="4" fill="url(#lgCap)"/>
+  <ellipse cx="100" cy="140" rx="52" ry="68" fill="url(#lg)"/>
+  <!-- ribs -->
+  <g stroke="#8a5f2a" stroke-width="1.6" opacity="0.55" fill="none">
+    <path d="M62 92 Q100 80 138 92"/>
+    <path d="M55 118 Q100 104 145 118"/>
+    <path d="M55 144 Q100 130 145 144"/>
+    <path d="M62 170 Q100 158 138 170"/>
+    <path d="M78 190 Q100 182 122 190"/>
+    <line x1="100" y1="72" x2="100" y2="208"/>
+  </g>
+  <rect x="86" y="206" width="28" height="12" rx="4" fill="url(#lgCap)"/>
+  <line x1="100" y1="218" x2="100" y2="252" stroke="#C49A55" stroke-width="2.5"/>
+  <circle cx="100" cy="256" r="4" fill="#C49A55"/>
+</svg>

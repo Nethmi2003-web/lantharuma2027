@@ -1,0 +1,45 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-midnight text-ivory font-body antialiased;
+}
+
+::selection {
+  @apply bg-gold/30 text-ivory;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: #10111a;
+}
+::-webkit-scrollbar-thumb {
+  background: #3a3226;
+  border-radius: 6px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #c49a55;
+}
+
+/* Lantern flicker glow */
+@keyframes lantern-glow {
+  0%, 100% { opacity: 0.55; }
+  50% { opacity: 0.85; }
+}
+
+.lantern-glow {
+  animation: lantern-glow 3.5s ease-in-out infinite;
+}
+
+/* Thin gold divider */
+.gold-rule {
+  @apply h-px w-24 bg-gradient-to-r from-transparent via-gold to-transparent;
+}

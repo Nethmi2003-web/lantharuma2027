@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <circle cx="50" cy="50" r="48" fill="#25212A" stroke="#C49A55" stroke-width="2"/>
+  <path d="M50 22c-8 10-14 16-14 24a14 14 0 0 0 28 0c0-8-6-14-14-24z" fill="#C49A55" opacity="0.9"/>
+  <rect x="46" y="62" width="8" height="10" rx="2" fill="#C49A55"/>
+  <text x="50" y="88" text-anchor="middle" font-size="9" fill="#E9D7B5" font-family="serif">2027</text>
+</svg>

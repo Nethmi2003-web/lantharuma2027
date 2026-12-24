@@ -1,0 +1,16 @@
+{
+  "name": "lantharuma-web",
+  "version": "1.0.0",
+  "private": true,
+  "description": "ලන්තෑරුම 2027 – SLIIT University Event Website",
+  "scripts": {
+    "dev:client": "npm --prefix client run dev",
+    "dev:server": "npm --prefix server run dev",
+    "dev": "concurrently \"npm run dev:client\" \"npm run dev:server\"",
+    "build": "npm --prefix client run build",
+    "start": "npm --prefix server start"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.0"
+  }
+}

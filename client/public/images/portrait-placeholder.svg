@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 533" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2a2138"/>
+      <stop offset="1" stop-color="#171320"/>
+    </linearGradient>
+    <radialGradient id="spot" cx="0.5" cy="0.32" r="0.6">
+      <stop offset="0" stop-color="#C49A55" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#C49A55" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="fig" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3d3350"/>
+      <stop offset="1" stop-color="#241d33"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="533" fill="url(#bg)"/>
+  <rect width="400" height="533" fill="url(#spot)"/>
+  <!-- decorative lanterns -->
+  <g opacity="0.5">
+    <ellipse cx="60" cy="90" rx="34" ry="46" fill="#E9B96A" opacity="0.25"/>
+    <ellipse cx="340" cy="140" rx="30" ry="40" fill="#E9B96A" opacity="0.2"/>
+    <ellipse cx="330" cy="430" rx="40" ry="52" fill="#E9B96A" opacity="0.22"/>
+    <ellipse cx="70" cy="470" rx="30" ry="40" fill="#E9B96A" opacity="0.18"/>
+  </g>
+  <!-- silhouette -->
+  <g fill="url(#fig)">
+    <circle cx="200" cy="215" r="62"/>
+    <path d="M200 285 C120 285 92 340 88 420 L88 533 L312 533 L312 420 C308 340 280 285 200 285 Z"/>
+  </g>
+  <!-- rim light -->
+  <path d="M200 155 a62 62 0 0 1 40 22" stroke="#C49A55" stroke-width="3" fill="none" opacity="0.7" stroke-linecap="round"/>
+</svg>
